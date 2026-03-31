@@ -3,16 +3,27 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f5f5f5;
+    background: linear-gradient(135deg, #1f3c88, #4facfe);
+    color: #fff;
 }
 
 h1 {
-    color: #333;
+    color: #ffeb3b;
     text-align: center;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+}
+
+p {
+    color: #e0f7fa;
+    text-align: center;
+    font-size: 1.2rem;
 }
 
 .container {
     max-width: 1200px;
-    margin: 0 auto;
+    margin: 30px auto;
     padding: 20px;
+    background: rgba(0, 0, 0, 0.27);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
 }
